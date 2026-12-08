@@ -50,6 +50,12 @@
       "title": "ليش البصل يبچّينا؟",
       "status": "cancelled",
       "note": "same topic as the reel published on 2026-12-02; never publish"
+    },
+    {
+      "date": "2026-12-10",
+      "slug": "2026-12-10-tannour",
+      "title": "ليش خبز التنور يلزگ؟",
+      "status": "queued"
     }
   ]
 }
