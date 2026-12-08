@@ -35,7 +35,8 @@
       "date": "2026-12-08",
       "slug": "2026-12-08-joza",
       "title": "ليش الجوزة تطفي؟",
-      "status": "queued"
+      "status": "published",
+      "permalink": "https://www.instagram.com/shlon.8bit/reel/DgsnzGZuNo4/"
     },
     {
       "date": "2026-12-09",
@@ -47,7 +48,8 @@
       "date": "2026-12-10",
       "slug": "2026-12-10-basal",
       "title": "ليش البصل يبچّينا؟",
-      "status": "queued"
+      "status": "cancelled",
+      "note": "same topic as the reel published on 2026-12-02; never publish"
     }
   ]
 }
