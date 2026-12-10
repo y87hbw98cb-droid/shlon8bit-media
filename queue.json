@@ -76,7 +76,8 @@
       "date": "2026-12-12",
       "slug": "2026-12-12-muwallida",
       "title": "شلون المولدة تسوي كهرباء؟",
-      "status": "queued"
+      "status": "queued",
+      "note": "the owner asked on 2026-12-10 for this one at 2026-12-11 00:00 Baghdad (a one-time task publishes it); left queued for 2026-12-12 as a fallback: the duplicate guard stops a second post"
     }
   ]
 }
