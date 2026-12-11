@@ -1,0 +1,58 @@
+{
+  "page": "shlon.8bit",
+  "timezone": "Asia/Baghdad",
+  "note": "Trial reels (shown by Instagram only to people who do not follow the page). One entry per trial; an entry with status \"queued\" is published on its date at its time. Entries are marked \"published\" by hand afterwards.",
+  "items": [
+    {
+      "date": "2026-12-11",
+      "time": "22:56",
+      "id": "t-2026-12-11-a",
+      "title": "الچاي ورا الأكل.. شيسوي بالحديد؟ (إعادة نشر)",
+      "video": "archive/2026-12-02-chai-hadeed.mp4",
+      "thumb_offset": 2200,
+      "status": "published",
+      "permalink": "https://www.instagram.com/reel/Dg0h2geyDCw/",
+      "note": "published by hand at the owner's request; media id 18116057024350833; original reel DgcEBuwo85W"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "13:17",
+      "id": "t-2026-12-12-a",
+      "title": "ليش المسگوف ينشوي واگف؟ (إعادة نشر)",
+      "video": "archive/2026-12-02-masgouf.mp4",
+      "thumb_offset": 2200,
+      "caption": "trials/t-2026-12-12-a.txt",
+      "status": "queued"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "16:17",
+      "id": "t-2026-12-12-b",
+      "title": "ليش خبز التنور يلزگ؟ (إعادة نشر)",
+      "video": "reels/2026-12-10-tannour/reel.mp4",
+      "cover": "reels/2026-12-10-tannour/cover.jpg",
+      "caption": "trials/t-2026-12-12-b.txt",
+      "status": "queued"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "13:17",
+      "id": "t-2026-12-13-a",
+      "title": "ليش نار بابا گرگر ما تنطفي؟ (إعادة نشر)",
+      "video": "archive/2026-12-02-gurgur.mp4",
+      "thumb_offset": 2200,
+      "caption": "trials/t-2026-12-13-a.txt",
+      "status": "queued"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "16:17",
+      "id": "t-2026-12-13-b",
+      "title": "ليش مي البصرة مالح؟ (إعادة نشر)",
+      "video": "reels/2026-12-07-basra/reel.mp4",
+      "cover": "reels/2026-12-07-basra/cover.jpg",
+      "caption": "trials/t-2026-12-13-b.txt",
+      "status": "queued"
+    }
+  ]
+}
