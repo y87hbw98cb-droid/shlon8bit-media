@@ -1,7 +1,7 @@
 {
   "page": "shlon.8bit",
   "timezone": "Asia/Baghdad",
-  "note": "One entry per reel. A reel with status \"queued\" is published on its date; \"published\" entries are kept as a record.",
+  "note": "One entry per reel. A reel with status \"queued\" is published on its date; \"published\" entries are kept as a record; \"planned\" entries are topics on the calendar that are not made yet (never published until they become \"queued\").",
   "items": [
     {
       "date": "2026-12-05",
@@ -101,6 +101,55 @@
       "slug": "2026-12-13-chai",
       "title": "ليش نخدّر الچاي؟",
       "status": "queued"
+    },
+    {
+      "date": "2026-12-14",
+      "slug": "2026-12-14-insulin",
+      "title": "شيصير بجسمك من تاكل حلو؟ (الأنسولين)",
+      "status": "planned",
+      "note": "asked for by a follower in the comments (how insulin works)"
+    },
+    {
+      "date": "2026-12-15",
+      "slug": "2026-12-15-sukkar-taqa",
+      "title": "شلون السكر يصير طاقة؟",
+      "status": "planned",
+      "note": "asked for by a follower in the comments (how sugars become energy)"
+    },
+    {
+      "date": "2026-12-16",
+      "slug": "2026-12-16-adhala",
+      "title": "شلون تكبر العضلة؟",
+      "status": "planned",
+      "note": "asked for by a follower in the comments (muscle growth)"
+    },
+    {
+      "date": "2026-12-17",
+      "slug": "2026-12-17-turshi",
+      "title": "ليش الطرشي ما يخرب؟",
+      "status": "planned",
+      "note": "page lesson: everyday Iraqi food, a why-question"
+    },
+    {
+      "date": "2026-12-18",
+      "slug": "2026-12-18-ic",
+      "title": "شنو الآيسي اللي جوّه الموبايل؟",
+      "status": "planned",
+      "note": "asked for by a follower in the comments (ICs in electronic devices)"
+    },
+    {
+      "date": "2026-12-19",
+      "slug": "2026-12-19-milh-may",
+      "title": "ليش الملح يحبس المي بالجسم؟",
+      "status": "planned",
+      "note": "asked for by a follower in the comments (water retention)"
+    },
+    {
+      "date": "2026-12-20",
+      "slug": "2026-12-20-hadeed",
+      "title": "منين ناخذ الحديد؟",
+      "status": "planned",
+      "note": "follow-up to the page's strongest reel (tea and iron); raised in the comments"
     }
   ]
 }
